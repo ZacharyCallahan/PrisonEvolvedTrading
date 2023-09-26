@@ -1,0 +1,9 @@
+name: PrisonEvolvedTrading
+version: '${project.version}'
+main: org.zachary.prisonevolvedtrading.PrisonEvolvedTrading
+api-version: '1.19'
+commands:
+  trade:
+    description: Trade with a village
+    usage: /<command>
+    aliases: [t]
